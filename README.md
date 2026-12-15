@@ -37,7 +37,7 @@ I'm a Computer Science Engineering graduate passionate about coding, exploring n
 
 ## ⚡ Inside My Tech Universe
 
-* 🐍 **Python Explorer** — Programming and problem-solving<br>
+* 🐍 **Python Explorer** — Programming and problem-solving
 * ☕ **Java Enthusiast** — Object-oriented programming fundamentals
 * 🎨 **Web Creator** — HTML and CSS
 * 🗄️ **Data Handler** — SQL and database fundamentals
@@ -46,8 +46,8 @@ I'm a Computer Science Engineering graduate passionate about coding, exploring n
 
 ### 🧰 My Tech Stack
 
-**Languages:** Python, Java
-**Web Technologies:** HTML, CSS
+**Languages:** Python, Java; <br>
+**Web Technologies:** HTML, CSS, JS
 **Database:** SQL
 **Areas of Interest:** Full Stack Development, Artificial Intelligence, Machine Learning
 
