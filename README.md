@@ -37,7 +37,7 @@ I'm a Computer Science Engineering graduate passionate about coding, exploring n
 
 ## ⚡ Inside My Tech Universe
 
-* 🐍 **Python Explorer** — Programming and problem-solving
+* 🐍 **Python Explorer** — Programming and problem-solving<br>
 * ☕ **Java Enthusiast** — Object-oriented programming fundamentals
 * 🎨 **Web Creator** — HTML and CSS
 * 🗄️ **Data Handler** — SQL and database fundamentals
