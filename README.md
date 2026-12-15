@@ -46,9 +46,9 @@ I'm a Computer Science Engineering graduate passionate about coding, exploring n
 
 ### 🧰 My Tech Stack
 
-**Languages:** Python, Java; <br>
-**Web Technologies:** HTML, CSS, JS
-**Database:** SQL
+**Languages:** Python, Java <br>
+**Web Technologies:** HTML, CSS, JS<br>
+**Database:** SQL<br>
 **Areas of Interest:** Full Stack Development, Artificial Intelligence, Machine Learning
 
 ---
